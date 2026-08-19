@@ -1,0 +1,541 @@
+
+{
+  "quiz": [
+    {
+      "question": "¿Cuál es la función principal de la inteligencia artificial en la vida cotidiana según su rol de asistente?",
+      "answerOptions": [
+        {
+          "text": "Actuar como un ayudante digital que sigue instrucciones para facilitar tareas.",
+          "isCorrect": true,
+          "rationale": "La IA se define como un asistente virtual que procesa información y ejecuta acciones basadas en las directrices del usuario."
+        },
+        {
+          "text": "Tomar decisiones finales de manera autónoma sin intervención humana.",
+          "isCorrect": false,
+          "rationale": "La responsabilidad de la decisión final recae siempre en el jefe o usuario humano, no en la herramienta."
+        },
+        {
+          "text": "Sustituir la creatividad humana mediante procesos automáticos.",
+          "isCorrect": false,
+          "rationale": "La IA depende de la creatividad y la revisión del usuario para obtener resultados valiosos."
+        },
+        {
+          "text": "Funcionar como un sistema con conciencia propia y sentimientos.",
+          "isCorrect": false,
+          "rationale": "Es un mito común; la IA carece de conciencia, dolor, alegría o emociones humanas."
+        }
+      ],
+      "hint": "Considérala como un soporte técnico que requiere guía constante."
+    },
+    {
+      "question": "¿Qué característica define la disponibilidad de la inteligencia artificial como asistente?",
+      "answerOptions": [
+        {
+          "text": "Está disponible las 24 horas del día, los 7 días de la semana.",
+          "isCorrect": true,
+          "rationale": "Se le describe como un ayudante incansable que sigue trabajando incluso mientras el usuario duerme."
+        },
+        {
+          "text": "Funciona únicamente en horarios laborales establecidos.",
+          "isCorrect": false,
+          "rationale": "A diferencia de un trabajador humano, los sistemas digitales no requieren descansos ni horarios fijos."
+        },
+        {
+          "text": "Requiere periodos de descanso de 8 horas para procesar datos.",
+          "isCorrect": false,
+          "rationale": "El procesamiento de datos es continuo y no depende de ciclos biológicos de descanso."
+        },
+        {
+          "text": "Solo se puede utilizar de manera presencial en una oficina.",
+          "isCorrect": false,
+          "rationale": "La naturaleza de estas herramientas permite su uso remoto desde diversos dispositivos con internet."
+        }
+      ],
+      "hint": "Es una de las mayores ventajas de los sistemas informáticos frente a los humanos."
+    },
+    {
+      "question": "¿Cómo debe ser la instrucción proporcionada a la IA para obtener un resultado preciso?",
+      "answerOptions": [
+        {
+          "text": "Debe ser vaga para que la IA use su propia imaginación.",
+          "isCorrect": false,
+          "rationale": "La falta de especificidad suele llevar a resultados genéricos o incorrectos que no cumplen el objetivo."
+        },
+        {
+          "text": "Debe ser específica y con reglas claras sobre lo que se busca.",
+          "isCorrect": true,
+          "rationale": "La IA no lee la mente; necesita directrices detalladas, ya sean escritas o habladas, para ejecutar bien la tarea."
+        },
+        {
+          "text": "Debe basarse en la telepatía y el conocimiento previo del usuario.",
+          "isCorrect": false,
+          "rationale": "La interacción con la IA requiere un canal de comunicación explícito como el texto o la voz."
+        },
+        {
+          "text": "No requiere instrucciones, ya que la IA sabe qué hacer automáticamente.",
+          "isCorrect": false,
+          "rationale": "Sin una orden del 'jefe' humano, la IA no tiene un punto de partida para actuar."
+        }
+      ],
+      "hint": "La claridad en las órdenes es fundamental para cualquier asistente."
+    },
+    {
+      "question": "¿Cuál es uno de los mitos más comunes sobre la inteligencia artificial y el mercado laboral?",
+      "answerOptions": [
+        {
+          "text": "Que la IA va a quitar el trabajo a todas las personas y dominar el mundo.",
+          "isCorrect": true,
+          "rationale": "Este es un temor frecuente que ignora que la IA es una herramienta para potenciar habilidades humanas, no un reemplazo total."
+        },
+        {
+          "text": "Que la IA ayuda a optimizar el tiempo de los trabajadores.",
+          "isCorrect": false,
+          "rationale": "Esto no es un mito, sino una realidad comprobada de la aplicación tecnológica en el trabajo."
+        },
+        {
+          "text": "Que la IA puede resumir textos largos de manera eficiente.",
+          "isCorrect": false,
+          "rationale": "El resumen de información es una función real y operativa de las herramientas de IA."
+        },
+        {
+          "text": "Que la IA permite traducir idiomas en tiempo real.",
+          "isCorrect": false,
+          "rationale": "La traducción es una capacidad técnica real que poseen estos sistemas."
+        }
+      ],
+      "hint": "Se relaciona con el miedo a ser reemplazado por máquinas."
+    },
+    {
+      "question": "¿Por qué es necesario validar la información que entrega la inteligencia artificial?",
+      "answerOptions": [
+        {
+          "text": "Porque la IA siempre tiene sentimientos encontrados.",
+          "isCorrect": false,
+          "rationale": "La IA no posee sentimientos ni emociones que afecten su juicio."
+        },
+        {
+          "text": "Porque a veces inventa cosas debido a que lee información sin control de veracidad.",
+          "isCorrect": true,
+          "rationale": "La IA recopila datos de internet donde existe libertad de expresión sin filtros estrictos de realidad."
+        },
+        {
+          "text": "Porque la IA solo habla un idioma a la vez.",
+          "isCorrect": false,
+          "rationale": "La mayoría de las IAs modernas son políglotas y manejan múltiples idiomas simultáneamente."
+        },
+        {
+          "text": "Porque la IA borra sus respuestas cada 5 minutos.",
+          "isCorrect": false,
+          "rationale": "Los sistemas suelen mantener historiales de chat y no eliminan información automáticamente por defecto."
+        }
+      ],
+      "hint": "Recuerda que no todo lo que está publicado en internet es 100% fidedigno."
+    },
+    {
+      "question": "¿Cuál es la distinción principal de la herramienta ChatGPT entre las IAs mencionadas?",
+      "answerOptions": [
+        {
+          "text": "Es ideal para conversar, tener lluvias de ideas y ser creativo.",
+          "isCorrect": true,
+          "rationale": "Se destaca por su capacidad conversacional similar a un chat de amigos y su flexibilidad para crear historias."
+        },
+        {
+          "text": "Se especializa únicamente en leer contratos legales de mil hojas.",
+          "isCorrect": false,
+          "rationale": "Aunque puede hacerlo, su enfoque principal es la versatilidad creativa y conversacional."
+        },
+        {
+          "text": "Solo funciona para buscar direcciones en mapas de Google.",
+          "isCorrect": false,
+          "rationale": "La navegación por mapas es una función específica de otros ecosistemas integrados, no el núcleo de ChatGPT."
+        },
+        {
+          "text": "No permite el uso de audio ni voz para comunicarse.",
+          "isCorrect": false,
+          "rationale": "ChatGPT permite la interacción mediante dictado y respuestas de audio."
+        }
+      ],
+      "hint": "Piensa en un amigo con el que puedes pelotear ideas nuevas."
+    },
+    {
+      "question": "¿Cuál es el 'superpoder' o característica principal de Gemini?",
+      "answerOptions": [
+        {
+          "text": "Es un investigador visual conectado directamente a internet y al ecosistema de Google.",
+          "isCorrect": true,
+          "rationale": "Al ser de Google, tiene acceso actualizado a la web y puede analizar imágenes y datos en tiempo real."
+        },
+        {
+          "text": "Es la única IA que habla español en todo el mundo.",
+          "isCorrect": false,
+          "rationale": "Casi todas las herramientas líderes de IA manejan múltiples idiomas, incluido el español."
+        },
+        {
+          "text": "Se utiliza exclusivamente para jugar videojuegos clásicos.",
+          "isCorrect": false,
+          "rationale": "Aunque puede ayudar con trucos, es una herramienta de productividad e investigación general."
+        },
+        {
+          "text": "No puede procesar información que haya pasado hoy mismo.",
+          "isCorrect": false,
+          "rationale": "Gemini destaca precisamente por su capacidad de dar actualizaciones recientes gracias a su conexión a internet."
+        }
+      ],
+      "hint": "Su nombre está vinculado a la empresa del buscador más grande del mundo."
+    },
+    {
+      "question": "¿Para qué tipo de tareas es especialmente útil la herramienta Claude?",
+      "answerOptions": [
+        {
+          "text": "Para redactar chistes cortos de manera informal.",
+          "isCorrect": false,
+          "rationale": "Aunque puede hacerlo, su fortaleza reside en la formalidad y el análisis profundo."
+        },
+        {
+          "text": "Para leer documentos extensos, resumir textos largos y realizar análisis detallados.",
+          "isCorrect": true,
+          "rationale": "Es reconocido como un 'lector veloz' capaz de procesar miles de hojas y compararlas con precisión."
+        },
+        {
+          "text": "Solo para generar imágenes artísticas de paisajes.",
+          "isCorrect": false,
+          "rationale": "Su enfoque es textual y analítico, no es una herramienta dedicada exclusivamente al diseño gráfico."
+        },
+        {
+          "text": "Para buscar el clima en tiempo real mejor que cualquier otra IA.",
+          "isCorrect": false,
+          "rationale": "La búsqueda de datos meteorológicos actuales suele ser más eficiente en herramientas como Gemini."
+        }
+      ],
+      "hint": "Considéralo un asistente muy educado y académico que ama los documentos pesados."
+    },
+    {
+      "question": "¿Qué representa la analogía de la 'mezcladora' al hablar de la inteligencia artificial?",
+      "answerOptions": [
+        {
+          "text": "Que la IA combina patrones y palabras de su base de datos sin sentir ni pensar.",
+          "isCorrect": true,
+          "rationale": "Funciona procesando información previa para predecir la mejor combinación de palabras según la instrucción."
+        },
+        {
+          "text": "Que la IA puede cocinar alimentos si se conecta a un electrodoméstico.",
+          "isCorrect": false,
+          "rationale": "Es una metáfora sobre el procesamiento de datos, no sobre capacidades físicas de cocina."
+        },
+        {
+          "text": "Que la IA mezcla los sentimientos del usuario con los suyos propios.",
+          "isCorrect": false,
+          "rationale": "La IA no tiene sentimientos propios, por lo que no puede haber una mezcla emocional."
+        },
+        {
+          "text": "Que la IA desordena la información para confundir al usuario.",
+          "isCorrect": false,
+          "rationale": "El objetivo de la IA es organizar y resolver situaciones, no generar confusión deliberada."
+        }
+      ],
+      "hint": "Se refiere a cómo maneja los datos para darte una respuesta coherente."
+    },
+    {
+      "question": "¿Cuál es una forma recomendada de registrarse en estas herramientas de IA para guardar el historial?",
+      "answerOptions": [
+        {
+          "text": "Ingresar como usuario anónimo sin registrar ningún dato.",
+          "isCorrect": false,
+          "rationale": "El modo anónimo no permite que la data se guarde en la nube para futuras consultas."
+        },
+        {
+          "text": "Utilizar una cuenta de Google, un correo electrónico o un número de teléfono.",
+          "isCorrect": true,
+          "rationale": "Registrar una cuenta asegura que las preferencias y el aprendizaje del asistente sobre el usuario se mantengan."
+        },
+        {
+          "text": "Pedirle a otra persona que use su cuenta por ti.",
+          "isCorrect": false,
+          "rationale": "Esto impide la personalización del asistente según tus necesidades y gustos propios."
+        },
+        {
+          "text": "No es posible registrarse; solo se usan mediante invitación física.",
+          "isCorrect": false,
+          "rationale": "Estas herramientas son accesibles digitalmente mediante el registro estándar en sus sitios web."
+        }
+      ],
+      "hint": "Tener una cuenta propia ayuda a que el asistente te 'conozca' mejor."
+    },
+    {
+      "question": "¿Cómo se describe el tono de voz o redacción de Claude en comparación con otras IAs?",
+      "answerOptions": [
+        {
+          "text": "Muy agresivo y cortante.",
+          "isCorrect": false,
+          "rationale": "Claude se caracteriza por ser amable y tener un estilo de escritura muy cuidado."
+        },
+        {
+          "text": "Extremadamente humano, educado y 'polite'.",
+          "isCorrect": true,
+          "rationale": "Su programación le otorga un estilo de redacción que se percibe como muy gentil y sofisticado."
+        },
+        {
+          "text": "Solo utiliza códigos binarios y números.",
+          "isCorrect": false,
+          "rationale": "Es una IA de lenguaje natural que se comunica mediante palabras fluidas, no código puro para el usuario."
+        },
+        {
+          "text": "Suena como un robot de película de los años 50.",
+          "isCorrect": false,
+          "rationale": "Las IAs modernas buscan una interacción natural y fluida, alejándose del tono robótico antiguo."
+        }
+      ],
+      "hint": "Tiene una personalidad digital muy dulce y servicial."
+    },
+    {
+      "question": "¿Qué tipo de archivos o datos puede analizar Gemini de manera eficiente?",
+      "answerOptions": [
+        {
+          "text": "Solo archivos de texto plano sin formato.",
+          "isCorrect": false,
+          "rationale": "Gemini es multimodal y puede procesar formatos mucho más complejos que el texto simple."
+        },
+        {
+          "text": "Imágenes, cuadros y situaciones que ocurren en tiempo real en la web.",
+          "isCorrect": true,
+          "rationale": "Gracias a su integración con Google, tiene facultades de visión y búsqueda web avanzada."
+        },
+        {
+          "text": "No puede ver imágenes, solo escucha audios.",
+          "isCorrect": false,
+          "rationale": "Gemini sí posee capacidades de análisis visual para interpretar fotografías o capturas de pantalla."
+        },
+        {
+          "text": "Solo registros contables de empresas de tecnología.",
+          "isCorrect": false,
+          "rationale": "Es una herramienta de propósito general que analiza cualquier tipo de información visual o textual."
+        }
+      ],
+      "hint": "Su capacidad va más allá de las palabras; también 'observa'."
+    },
+    {
+      "question": "¿Qué se debe hacer si la respuesta de una IA suena muy robótica o aburrida?",
+      "answerOptions": [
+        {
+          "text": "Dejar de usar la inteligencia artificial para siempre.",
+          "isCorrect": false,
+          "rationale": "La IA es ajustable y el problema suele ser la forma en que se le pidió la información."
+        },
+        {
+          "text": "Cambiar el 'prompt' o instrucción pidiéndole un tono más divertido o específico.",
+          "isCorrect": true,
+          "rationale": "Ajustar las directrices permite que la IA modifique su estilo de respuesta para adaptarse al usuario."
+        },
+        {
+          "text": "Reiniciar la computadora para que cambie de personalidad.",
+          "isCorrect": false,
+          "rationale": "La 'personalidad' de la respuesta depende del texto de entrada, no del estado del hardware."
+        },
+        {
+          "text": "No se puede hacer nada; es su naturaleza fija.",
+          "isCorrect": false,
+          "rationale": "La IA es sumamente flexible y responde a las restricciones de estilo que el usuario imponga."
+        }
+      ],
+      "hint": "Tú tienes el control sobre cómo quieres que te hable tu asistente."
+    },
+    {
+      "question": "¿En qué consiste el círculo del éxito al usar inteligencia artificial?",
+      "answerOptions": [
+        {
+          "text": "En dejar que la IA haga todo el trabajo sin revisarlo.",
+          "isCorrect": false,
+          "rationale": "Sin revisión humana, se corre el riesgo de entregar información incorrecta o de baja calidad."
+        },
+        {
+          "text": "En combinar objetivo, empatía y creatividad humana con las instrucciones para la IA.",
+          "isCorrect": true,
+          "rationale": "El éxito reside en cómo el humano utiliza su criterio para guiar a la herramienta digital."
+        },
+        {
+          "text": "En comprar la computadora más cara del mercado.",
+          "isCorrect": false,
+          "rationale": "El éxito con la IA depende de la habilidad del usuario y no exclusivamente del costo del equipo."
+        },
+        {
+          "text": "En usar las tres herramientas al mismo tiempo para la misma tarea siempre.",
+          "isCorrect": false,
+          "rationale": "Comparar es bueno, pero el éxito real es saber elegir la herramienta adecuada según la tarea."
+        }
+      ],
+      "hint": "Se trata de la sinergia entre tu mente y la capacidad de procesamiento del asistente."
+    },
+    {
+      "question": "Al pedirle una receta de cocina a la IA, ¿por qué es importante mencionar el lugar donde se comprarán los ingredientes?",
+      "answerOptions": [
+        {
+          "text": "Para que la IA vaya a comprarlos por ti.",
+          "isCorrect": false,
+          "rationale": "La IA no tiene presencia física ni capacidad autónoma de realizar compras en el mundo real."
+        },
+        {
+          "text": "Para que la IA ajuste los ingredientes a lo que realmente está disponible en ese comercio local.",
+          "isCorrect": true,
+          "rationale": "Proporcionar el contexto del supermercado ayuda a que la receta sea práctica y ejecutable."
+        },
+        {
+          "text": "Para que la IA te dé cupones de descuento automáticamente.",
+          "isCorrect": false,
+          "rationale": "Aunque puede buscar ofertas, su función principal en este caso es la coherencia de la receta."
+        },
+        {
+          "text": "No es importante, la IA conoce todos los inventarios del mundo por telepatía.",
+          "isCorrect": false,
+          "rationale": "La IA necesita datos específicos del usuario para filtrar la información de su inmensa base de datos."
+        }
+      ],
+      "hint": "El contexto ayuda a que la respuesta sea útil en tu realidad inmediata."
+    },
+    {
+      "question": "¿Qué diferencia a una persona humana de una IA al responder sobre una experiencia personal?",
+      "answerOptions": [
+        {
+          "text": "La persona es más técnica y detallada científicamente.",
+          "isCorrect": false,
+          "rationale": "Por lo general, los humanos usan un lenguaje más sencillo y emocional que las explicaciones técnicas de la IA."
+        },
+        {
+          "text": "El humano responde con coherencia emocional y sencillez, mientras la IA puede ser redundante o excesivamente técnica.",
+          "isCorrect": true,
+          "rationale": "La IA tiende a volcar mucha data científica incluso cuando se le pregunta algo simple, a diferencia del enfoque humano."
+        },
+        {
+          "text": "La IA siempre responde con más sentimientos que el humano.",
+          "isCorrect": false,
+          "rationale": "La IA simula lenguaje, pero carece de la base emocional real que tiene una persona."
+        },
+        {
+          "text": "No hay ninguna diferencia; son imposibles de distinguir.",
+          "isCorrect": false,
+          "rationale": "A menudo el exceso de datos innecesarios o el tono neutral delatan el uso de inteligencia artificial."
+        }
+      ],
+      "hint": "Piensa en cómo contaría un amigo que fue a una fiesta comparado con un reporte de datos."
+    },
+    {
+      "question": "¿Qué debe hacer un usuario si tiene miedo de romper la computadora al usar IA?",
+      "answerOptions": [
+        {
+          "text": "Usarla solo con guantes de seda.",
+          "isCorrect": false,
+          "rationale": "El uso de la IA es puramente digital y no afecta físicamente al hardware de esa manera."
+        },
+        {
+          "text": "Perder el miedo, ya que escribir mal no rompe nada y se puede corregir infinitamente.",
+          "isCorrect": true,
+          "rationale": "La exploración y el error son parte fundamental del aprendizaje en el manejo de estas herramientas."
+        },
+        {
+          "text": "Pedir permiso por escrito al creador de la IA antes de cada pregunta.",
+          "isCorrect": false,
+          "rationale": "Las herramientas están diseñadas para el uso libre y constante de cualquier usuario registrado."
+        },
+        {
+          "text": "Solo mirar cómo otros la usan para no arriesgarse.",
+          "isCorrect": false,
+          "rationale": "La mejor forma de aprender inteligencia artificial es mediante el dinamismo y la práctica directa."
+        }
+      ],
+      "hint": "La curiosidad y la experimentación son las mejores reglas del juego aquí."
+    },
+    {
+      "question": "¿Cómo ayuda la IA a optimizar el tiempo en tareas aburridas?",
+      "answerOptions": [
+        {
+          "text": "Haciendo que el reloj avance más rápido.",
+          "isCorrect": false,
+          "rationale": "La IA no tiene control sobre la percepción física del tiempo."
+        },
+        {
+          "text": "Resolviendo resúmenes, traducciones o planes tediosos mientras el usuario hace otras actividades.",
+          "isCorrect": true,
+          "rationale": "Delegar tareas mecánicas o de procesamiento de datos permite al humano ser más 'multitasking'."
+        },
+        {
+          "text": "Eliminando la necesidad de que el humano piense por completo.",
+          "isCorrect": false,
+          "rationale": "El humano sigue siendo el jefe que debe analizar y tomar las decisiones finales."
+        },
+        {
+          "text": "Obligando al usuario a trabajar el doble de rápido.",
+          "isCorrect": false,
+          "rationale": "El objetivo es que el trabajo sea más sencillo y eficiente, no necesariamente más agotador."
+        }
+      ],
+      "hint": "Se trata de liberar al humano de procesos repetitivos y largos."
+    },
+    {
+      "question": "¿Qué significa que la IA no tiene conciencia?",
+      "answerOptions": [
+        {
+          "text": "Que siempre toma malas decisiones morales.",
+          "isCorrect": false,
+          "rationale": "Al no tener moral ni conciencia, simplemente actúa bajo parámetros lógicos de datos."
+        },
+        {
+          "text": "Que no tiene sentimientos, dolor, alegría ni voz de la conciencia propia.",
+          "isCorrect": true,
+          "rationale": "Es un sistema de procesamiento de información que no experimenta estados subjetivos humanos."
+        },
+        {
+          "text": "Que se olvida de todo lo que le dijiste ayer.",
+          "isCorrect": false,
+          "rationale": "La mayoría de las IAs tienen memoria de contexto dentro de sus chats para dar continuidad."
+        },
+        {
+          "text": "Que no puede entender ningún idioma humano.",
+          "isCorrect": false,
+          "rationale": "Entiende los idiomas perfectamente mediante el análisis de patrones, no por conciencia biológica."
+        }
+      ],
+      "hint": "Recuerda que no es un ser vivo, sino un programa informático avanzado."
+    },
+    {
+      "question": "¿Cuál es la recomendación final sobre el uso de las tres herramientas (ChatGPT, Gemini y Claude)?",
+      "answerOptions": [
+        {
+          "text": "Elegir solo una y borrar las demás para no confundirse.",
+          "isCorrect": false,
+          "rationale": "Mantener las tres permite comparar resultados y usar la mejor según la situación."
+        },
+        {
+          "text": "Usarlas y compararlas para decidir cuál se adapta mejor a las necesidades personales de cada uno.",
+          "isCorrect": true,
+          "rationale": "La afinidad con la herramienta depende de lo que el usuario esté buscando en cada momento."
+        },
+        {
+          "text": "Usarlas solo una vez al año para no saturarlas.",
+          "isCorrect": false,
+          "rationale": "El uso frecuente es lo que permite desarrollar la habilidad de interactuar con ellas eficazmente."
+        },
+        {
+          "text": "No usarlas si no se tiene un título en ingeniería informática.",
+          "isCorrect": false,
+          "rationale": "Cualquier persona puede aprender a usarlas desde cero, sin necesidad de conceptos técnicos profundos iniciales."
+        }
+      ],
+      "hint": "La decisión final siempre está en manos del 'consumidor' digital."
+    }
+  ],
+  "topics": {
+    "covered": [
+      "Concepto de Inteligencia Artificial",
+      "Mitos y Verdades de la IA",
+      "Herramientas de IA (ChatGPT, Gemini, Claude)",
+      "Interacción y Prompts",
+      "Registro y Configuración de Cuentas"
+    ],
+    "followUp": [
+      "Técnicas avanzadas de redacción de instrucciones (Prompts)",
+      "Seguridad digital y manejo de datos en la nube",
+      "IA Generativa para imágenes y video",
+      "Análisis crítico de la veracidad de la información en internet",
+      "Optimización de la productividad laboral con asistentes virtuales"
+    ]
+  }
+}
